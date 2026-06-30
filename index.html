@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Hearth & Bean Café | By Shreyash More</title>
+    <meta
+      name="description"
+      content="A cozy café serving handcrafted coffee, fresh pastries, and warm hospitality, proudly led by Shreyash More."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="hero">
+      <nav class="navbar container">
+        <a class="brand" href="#">Hearth & Bean<span>by Shreyash More</span></a>
+        <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+        <div class="nav-links">
+          <a href="#about">About</a>
+          <a href="#menu">Menu</a>
+          <a href="#visit">Visit</a>
+          <a href="#contact">Contact</a>
+        </div>
+      </nav>
+
+      <div class="hero-content container">
+        <div class="hero-copy">
+          <p class="eyebrow">Owned by Shreyash More</p>
+          <h1>Where passion meets the perfect cup.</h1>
+          <p>
+            A refined neighborhood café where signature espresso drinks, fresh bakes, and a
+            warm atmosphere come together to create memorable moments every day.
+          </p>
+          <div class="hero-actions">
+            <a href="#menu" class="btn btn-primary">Explore Menu</a>
+            <a href="#visit" class="btn btn-secondary">Book a Table</a>
+          </div>
+        </div>
+        <div class="hero-card">
+          <h2>From the owner</h2>
+          <p>“Every cup is made with heart.”</p>
+          <span>Shreyash More brings a personal touch to every detail, from roasting to hospitality.</span>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section id="about" class="section container about-section">
+        <div>
+          <p class="eyebrow">Our story</p>
+          <h2>Crafted with care from sunrise to sunset.</h2>
+          <p>
+            Hearth & Bean began as a neighborhood gathering place for slow mornings and
+            meaningful conversations. Founded by Shreyash More, the café blends warm
+            hospitality, premium coffee, and thoughtful comfort in every visit.
+          </p>
+        </div>
+        <div class="about-highlights">
+          <article>
+            <h3>Locally roasted</h3>
+            <p>We partner with nearby roasters for rich, seasonal blends.</p>
+          </article>
+          <article>
+            <h3>Fresh daily</h3>
+            <p>Our pastries and sandwiches are baked and prepped each morning.</p>
+          </article>
+          <article>
+            <h3>Personal touch</h3>
+            <p>Every guest is welcomed like family, thanks to the care of Shreyash More.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section container experience-section">
+        <div class="experience-card">
+          <p class="eyebrow">Why guests love us</p>
+          <h2>A calm retreat with exceptional flavor and heartfelt service.</h2>
+        </div>
+        <div class="stats-grid">
+          <article class="stat-card">
+            <strong>12+</strong>
+            <span>Years of coffee craft</span>
+          </article>
+          <article class="stat-card">
+            <strong>4.9/5</strong>
+            <span>Guest satisfaction</span>
+          </article>
+          <article class="stat-card">
+            <strong>Daily</strong>
+            <span>Fresh pastries & seasonal specials</span>
+          </article>
+        </div>
+      </section>
+
+      <section id="menu" class="section menu-section">
+        <div class="container">
+          <div class="section-heading">
+            <p class="eyebrow">Signature menu</p>
+            <h2>Favorites that keep regulars coming back.</h2>
+          </div>
+          <div class="menu-grid">
+            <article class="menu-card">
+              <h3>Espresso Sunrise</h3>
+              <p>Double espresso with orange blossom syrup and a dash of cream.</p>
+              <span>$5.50</span>
+            </article>
+            <article class="menu-card">
+              <h3>Golden Oat Latte</h3>
+              <p>Velvety oat milk latte topped with warming turmeric spice.</p>
+              <span>$6.00</span>
+            </article>
+            <article class="menu-card">
+              <h3>Maple Morning Bun</h3>
+              <p>Flaky pastry glazed with maple butter and toasted pecans.</p>
+              <span>$4.75</span>
+            </article>
+            <article class="menu-card">
+              <h3>Garden Toast</h3>
+              <p>Toasted sourdough with whipped feta, tomato, and herbs.</p>
+              <span>$8.50</span>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="visit" class="section container visit-section">
+        <div class="visit-copy">
+          <p class="eyebrow">Visit us</p>
+          <h2>Open every day for slow mornings and cozy evenings.</h2>
+          <p>Mon–Fri: 7:00 AM – 7:00 PM</p>
+          <p>Sat–Sun: 8:00 AM – 8:00 PM</p>
+          <p>123 Willow Street, Downtown</p>
+        </div>
+        <form class="reservation-form" id="reservation-form">
+          <h3>Reserve a table</h3>
+          <input type="text" name="name" placeholder="Your name" required />
+          <input type="email" name="email" placeholder="Email address" required />
+          <input type="date" name="date" required />
+          <input type="time" name="time" required />
+          <button type="submit" class="btn btn-primary">Request Reservation</button>
+          <p class="form-message" id="form-message" aria-live="polite"></p>
+        </form>
+      </section>
+    </main>
+
+    <footer id="contact" class="footer">
+      <div class="container footer-inner">
+        <div>
+          <h3>Hearth & Bean</h3>
+          <p>Lovely coffee, fresh bakes, and friendly faces.</p>
+        </div>
+        <div>
+          <a href="mailto:shreyash@hearthandbean.com">shreyash@hearthandbean.com</a>
+          <a href="tel:+1234567890">+1 (234) 567-890</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
